@@ -234,11 +234,6 @@ html {
   scroll-behavior: smooth;
 }
 
-.ad {
-  max-width: 700px;
-  margin: 0 auto;
-}
-
 .cloud-wipe-container {
   position: fixed;
   /* スクロール中も画面に固定 */

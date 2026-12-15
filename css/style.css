@@ -321,6 +321,7 @@ body *::-webkit-scrollbar-thumb:hover {
   background: #555;
 }
 
+h1,
 h2,
 .bold {
   font-family: "M PLUS Rounded 1c", sans-serif;

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://simatwuku.pages.dev/sitemap.xml
